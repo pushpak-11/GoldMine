@@ -1,8 +1,4 @@
-Got it 👍
-Below is a **single, complete, production-ready `README.md`** for your GitHub repository.
-You can **copy-paste this exactly** and just change the GitHub URL if you want.
 
----
 
 ```md
 # GoldMine 🟡
